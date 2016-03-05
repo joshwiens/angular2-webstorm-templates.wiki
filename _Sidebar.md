@@ -5,9 +5,9 @@
 * [External Componenet](https://github.com/d3viant0ne/angular2-webstorm-snippets/wiki/Component-Templates)
 
 **Directive Templates**
-* [Empty Componenet](https://github.com/d3viant0ne/angular2-webstorm-snippets/wiki/Component-Templates)
-* [Basic Componenet](https://github.com/d3viant0ne/angular2-webstorm-snippets/wiki/Component-Templates)
-* [Complex Componenet](https://github.com/d3viant0ne/angular2-webstorm-snippets/wiki/Component-Templates)
+* [Empty Directive](https://github.com/d3viant0ne/angular2-webstorm-snippets/wiki/Component-Templates)
+* [Basic Directive](https://github.com/d3viant0ne/angular2-webstorm-snippets/wiki/Component-Templates)
+* [Complex Directive](https://github.com/d3viant0ne/angular2-webstorm-snippets/wiki/Component-Templates)
 
 **Route Configuration Templates**
 * [Empty Route Config](https://github.com/d3viant0ne/angular2-webstorm-snippets/wiki/Component-Templates)
