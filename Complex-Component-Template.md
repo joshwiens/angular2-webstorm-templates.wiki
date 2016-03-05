@@ -8,9 +8,9 @@
 6. Type desired selector name and hit enter
 7. Type desired style sheet extension and hit enter or just hit enter to accept the default (css)
 
-> Template & style URLs are based of the file name
+_Template & style URLs are based of the file name_
 
-> Class name is based on the selector name
+_Class name is based on the selector name_
 
 #### Demo
 
