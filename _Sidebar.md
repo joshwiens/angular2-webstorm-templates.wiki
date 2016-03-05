@@ -1,7 +1,7 @@
 **Component Templates**
 * [Empty Componenet](https://github.com/d3viant0ne/angular2-webstorm-snippets/wiki/Component-Templates)
 * [Basic Componenet](https://github.com/d3viant0ne/angular2-webstorm-snippets/wiki/Component-Templates)
-* [Complex Componenet](https://github.com/d3viant0ne/angular2-webstorm-snippets/wiki/Component-Templates)
+* [Complex Componenet](https://github.com/d3viant0ne/angular2-webstorm-templates/wiki/Component-Template---Complex)
 * [External Componenet](https://github.com/d3viant0ne/angular2-webstorm-snippets/wiki/Component-Templates)
 
 **Directive Templates**
