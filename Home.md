@@ -15,5 +15,16 @@ On OSX that would be ~/Library/Preferences/WebStorm{Version}/templates
 Until the templates stabilize, I would expect changes based on either Angular2/TypeScript the StyleGuide or user feedback on how they flow.
 
 **When using the main Angular2-StyleGuide-LiveTemplates.xml** 
+
 I am leaving a section at the bottom of the XML file for users to add their own Templates.
 
+![User Custom XML Comment](https://github.com/d3viant0ne/angular2-webstorm-templates/blob/master/assets/user-custom.png)
+
+Adding your extensions / customizations in this section will simplify updates from ~HEAD
+
+#### Contributing
+- Pull requests for any issues in usability/flow or deviations from the [StyleGuide](https://github.com/mgechev/angular2-style-guide) are always appreciated.
+- Please keep in mind these templates are based off what is defined in the StyleGuide, this is not the place to debate those style guidelines
+- Remember a change to a Template / Snippet has to be coordinated across three different repositories.
+
+> Lastly, I hope these templates are helpful. If you have any questions or problems, open up an [issue](https://github.com/d3viant0ne/angular2-webstorm-templates/issues)
