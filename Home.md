@@ -28,6 +28,6 @@ I would highly suggest you commit customizations to a fork of this repo and copy
 #### Contributing
 - Issues & Pull requests for any problems in usability/flow or deviations from the [StyleGuide](https://github.com/mgechev/angular2-style-guide) are always appreciated.
 - Please keep in mind these templates are based off what is defined in the StyleGuide, this is not the place to debate those style guidelines. [This is the place for any discussion](https://github.com/mgechev/angular2-style-guide)
-- Remember a change to a Template / Snippet has to be coordinated across three different repositories.
+- Remember a change to a Template / Snippet has to be coordinated across three different repositories. I will merge appropriate PR's when I can coordinate the changes across all of the repos to maintain consistency. 
 
 > Lastly, I hope these templates are helpful. If you have any questions or problems, open up an [issue](https://github.com/d3viant0ne/angular2-webstorm-templates/issues)
