@@ -21,7 +21,7 @@ I am leaving a section at the bottom of the XML file for users to add their own 
 
 Adding your extensions / customizations in this section will simplify updates from ~HEAD
 
-**Note** WebStorm/IntelliJ will reformat the XML file as soon as you edit a template & save.
+**Note** - WebStorm/IntelliJ will reformat the XML file as soon as you edit a template & save.
 
 I would highly suggest you commit customizations to a fork of this repo and copy the file into your templates folder. It will make picking up changes from ~HEAD much less painful.
 
