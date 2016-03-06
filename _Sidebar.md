@@ -6,7 +6,7 @@
 
 **Directive Templates**
 * [Empty Directive](https://github.com/d3viant0ne/angular2-webstorm-snippets/wiki/Component-Templates)
-* [Basic Directive](https://github.com/d3viant0ne/angular2-webstorm-snippets/wiki/Component-Templates)
+* [Basic Directive](https://github.com/d3viant0ne/angular2-webstorm-templates/wiki/Basic-Directive-Template)
 * [Complex Directive](https://github.com/d3viant0ne/angular2-webstorm-templates/wiki/Complex-Directive-Template)
 
 **Route Configuration Templates**
