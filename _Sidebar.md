@@ -23,4 +23,4 @@
 * [Parent Route](https://github.com/d3viant0ne/angular2-webstorm-snippets/wiki/Component-Templates)
 
 **Service Template**
-* [Empty Service](https://github.com/d3viant0ne/angular2-webstorm-snippets/wiki/Component-Templates)
+* [Empty Service](https://github.com/d3viant0ne/angular2-webstorm-templates/wiki/Empty-Service-Template)
