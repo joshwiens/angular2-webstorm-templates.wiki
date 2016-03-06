@@ -21,6 +21,10 @@ I am leaving a section at the bottom of the XML file for users to add their own 
 
 Adding your extensions / customizations in this section will simplify updates from ~HEAD
 
+**Note** WebStorm/IntelliJ will reformat the XML file as soon as you edit a template & save.
+
+I would highly suggest you commit customizations to a fork of this repo and copy the file into your templates folder. It will make picking up changes from ~HEAD much less painful.
+
 #### Contributing
 - Issues & Pull requests for any problems in usability/flow or deviations from the [StyleGuide](https://github.com/mgechev/angular2-style-guide) are always appreciated.
 - Please keep in mind these templates are based off what is defined in the StyleGuide, this is not the place to debate those style guidelines. [This is the place for any discussion](https://github.com/mgechev/angular2-style-guide)
