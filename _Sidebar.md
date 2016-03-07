@@ -17,7 +17,7 @@
 
 **Route Templates**
 * [Basic Route](https://github.com/d3viant0ne/angular2-webstorm-templates/wiki/Basic-Route-Template)
-* [Redirect Route](https://github.com/d3viant0ne/angular2-webstorm-snippets/wiki/Component-Templates)
+* [Redirect Route](https://github.com/d3viant0ne/angular2-webstorm-templates/wiki/Redirect-Route-Template)
 * [Param Route](https://github.com/d3viant0ne/angular2-webstorm-snippets/wiki/Component-Templates)
 * [Wildcard Route](https://github.com/d3viant0ne/angular2-webstorm-snippets/wiki/Component-Templates)
 * [Data Route](https://github.com/d3viant0ne/angular2-webstorm-snippets/wiki/Component-Templates)
