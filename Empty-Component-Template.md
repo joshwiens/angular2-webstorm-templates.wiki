@@ -1,11 +1,20 @@
 #### Usage
 
-1. cmd + n to create a new file
-2. Type "typ" to sort the file list to TypeScript & hit enter
-3. Type "ng2" which will bring up the templates list & "c" to scope to **Component Templates**
-4. Arrow key to ng2comp and hit enter
+1. Type "ng2" which will bring up the templates list & "c" to scope to **Component Templates**
+2. Arrow key to ng2comp and hit enter
 
 _This is a bare bones @Component, check the other Component Templates for robust snippets_
+
+#### Alternate Usage ( **Preferred** )
+For the most basic Live Templates, it's just as productive if not more to just **use the built-in completion provided with the TypeScript package**.
+
+1. Type "@Comp" and hit enter
+
+Here is why it's faster ...
+
+`import {Component} from 'angular2/core';`
+
+The module import is added automatically to the top of the file. If an import for the 'angular2/core' module already exists, it is added to the list.
 
 #### Demo
 
