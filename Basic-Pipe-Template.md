@@ -5,8 +5,7 @@
 3. Type desired **pipe prefix** and hit enter
 4. Type desired **pipe name** and hit enter
 
-
-![](https://github.com/d3viant0ne/angular2-webstorm-templates/blob/master/assets/tip.png) - Add missing module imports using the WebStorm Shortcut " **alt/option + enter** "
+**Pro Tip** - Add missing module imports using the WebStorm Shortcut " **alt/option + enter** "
 
 _Class name is based on the pipe name_
 
