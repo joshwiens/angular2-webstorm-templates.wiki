@@ -18,4 +18,4 @@ The module import is added automatically to the top of the file. If an import fo
 
 #### Demo
 
-![](https://github.com/d3viant0ne/angular2-webstorm-templates/blob/master/assets/empty-component.gif)
+![](https://github.com/d3viant0ne/angular2-webstorm-templates/blob/master/assets/empty-component-alternate.gif)
