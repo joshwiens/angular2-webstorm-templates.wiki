@@ -1,12 +1,12 @@
 #### Usage
 
-1. cmd + n to create a new file
-2. Type "typ" to sort the file list to TypeScript & hit enter
-3. Type "ng2" which will bring up the templates list & "c" to scope to **Component Templates**
-4. Arrow key to ng2compComplex and hit enter
-5. Type desired **selector prefix** and hit enter
-6. Type desired **selector name** and hit enter
-7. Type desired **style sheet extension** and hit enter or just hit enter to accept the default (css)
+1. Type "ng2" which will bring up the templates list & "c" to scope to **Component Templates**
+2. Arrow key to ng2compComplex and hit enter
+3. Type desired **selector prefix** and hit enter
+4. Type desired **selector name** and hit enter
+5. Type desired **style sheet extension** and hit enter or just hit enter to accept the default (css)
+
+**Pro Tip** - Add missing module imports using the WebStorm Shortcut " **alt/option + enter** "
 
 _Template & style URLs are based of the file name_
 
