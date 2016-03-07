@@ -12,6 +12,9 @@
 **HTML Built-in Directives**
 * [HTML Directives](https://github.com/d3viant0ne/angular2-webstorm-templates/wiki/HTML-Built-in-Directives)
 
+**Pipe Templates**
+* [Basic Pipe](https://github.com/d3viant0ne/angular2-webstorm-templates/wiki/Basic-Pipe-Template)
+
 **Route Configuration Templates**
 * [Basic Route Config](https://github.com/d3viant0ne/angular2-webstorm-templates/wiki/Basic-Route-Config-Template)
 
