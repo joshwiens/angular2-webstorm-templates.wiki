@@ -12,7 +12,5 @@ Supported built-ins
 *  ngIF
 *  ngSwitch
 *  ngSwitchWhen
-*  ngSwitchDefault
 *  ngClass
 *  ngModel
-*  ngForm
