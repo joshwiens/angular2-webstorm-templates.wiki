@@ -1,11 +1,11 @@
 #### Usage
 
-1. cmd + n to create a new file
-2. Type "typ" to sort the file list to TypeScript & hit enter
-3. Type "ng2" which will bring up the templates list & "c" to scope to **Component Templates**
-4. Arrow key to ng2compBasic and hit enter
-5. Type desired **selector prefix** and hit enter
-6. Type desired **selector name** and hit enter
+1. Type "ng2" which will bring up the templates list & "c" to scope to **Component Templates**
+2. Arrow key to ng2compBasic and hit enter
+3. Type desired **selector prefix** and hit enter
+4. Type desired **selector name** and hit enter
+
+**Pro Tip** - Add missing module imports using the WebStorm Shortcut " **alt/option + enter** "
 
 _Template name is based of the file name_
 
