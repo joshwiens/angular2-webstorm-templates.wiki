@@ -6,7 +6,7 @@
 _This is a bare bones @Directive, check the other Directive Templates for robust snippets_
 
 #### Alternate Usage ( **Preferred** )
-For the most basic Live Templates, it's just as productive if not more to just use the completion provided with the TypeScript package.
+For the most basic Live Templates, it's just as productive if not more to just **use the built-in completion provided with the TypeScript package**.
 
 1. Type "@Direc" and hit enter
 
