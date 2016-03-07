@@ -13,7 +13,7 @@
 * [HTML Directives](https://github.com/d3viant0ne/angular2-webstorm-templates/wiki/HTML-Built-in-Directives)
 
 **Route Configuration Templates**
-* [Basic Route Config](https://github.com/d3viant0ne/angular2-webstorm-snippets/wiki/Component-Templates)
+* [Basic Route Config](https://github.com/d3viant0ne/angular2-webstorm-templates/wiki/Basic-Route-Config-Template)
 
 **Route Templates**
 * [Default Route](https://github.com/d3viant0ne/angular2-webstorm-snippets/wiki/Component-Templates)
