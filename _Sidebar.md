@@ -21,7 +21,7 @@
 * [Param Route](https://github.com/d3viant0ne/angular2-webstorm-templates/wiki/Parameterized-Route-Template)
 * [Wildcard Route](https://github.com/d3viant0ne/angular2-webstorm-templates/wiki/Wildcard-Route-Template)
 * [Data Route](https://github.com/d3viant0ne/angular2-webstorm-templates/wiki/Data-Route-Template)
-* [Parent Route](https://github.com/d3viant0ne/angular2-webstorm-snippets/wiki/Component-Templates)
+* [Parent Route](https://github.com/d3viant0ne/angular2-webstorm-templates/wiki/Parent-Route-Template)
 
 **Service Template**
 * [Empty Service](https://github.com/d3viant0ne/angular2-webstorm-templates/wiki/Empty-Service-Template)
