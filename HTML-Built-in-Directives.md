@@ -6,6 +6,7 @@
 _HTML Directives are scoped to HTML files only_
 
 #### Demo
+![Built-ins Demo](https://github.com/d3viant0ne/angular2-webstorm-templates/blob/master/assets/builtin-directives.gif)
 
 Supported built-ins
 *  ngFor
